@@ -1,7 +1,7 @@
 --!nolint LocalShadow
 type PredicateFn = (ms: ModuleScript) -> boolean
 
-const function LoadModuleAsync(item: ModuleScript, methodName: string)
+local function LoadModuleAsync(item: ModuleScript, methodName: string)
 	local timeoutThread = task.delay(10, warn, `Infinite yield possible while loading '{item:GetFullName()}'`)
 	local ok, result: unknown = pcall(require, item)
 
@@ -37,7 +37,7 @@ const function LoadModuleAsync(item: ModuleScript, methodName: string)
 	end
 end
 
-const Loader = {}
+local Loader = {}
 
 function Loader.LoadDescendants(instance: Instance, methodName: string, PredicateFn: PredicateFn?)
 	Loader.LoadList(instance:QueryDescendants("ModuleScript"), methodName, PredicateFn)
