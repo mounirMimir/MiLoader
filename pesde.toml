@@ -1,9 +1,11 @@
 name = "mimir/miloader"
-version = "0.1.0"
-description = "load ur modules"
+version = "0.1.1-rc.1"
+description = "A lightweight Luau utility for automatically loading ModuleScripts and calling their initialization methods."
 authors = ["mimir"]
+repository = "https://github.com/mounirMimir/MiLoader"
 license = "MIT"
 includes = ["pesde.toml", "README.md", "LICENSE", "src/**/*.luau"]
+
 
 [target]
 environment = "roblox"
